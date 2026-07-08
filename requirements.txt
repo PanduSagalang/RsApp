@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pywebview
+pydantic
+python-multipart
+pdfplumber
+pandas
+pillow
+pytesseract
+pdf2image
+PyMuPDF
+apscheduler
+reportlab
